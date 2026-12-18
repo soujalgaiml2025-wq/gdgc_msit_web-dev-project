@@ -16,7 +16,22 @@ const db = require('./db');
 const seed = require('./seed');
 
 const PORT = process.env.PORT || 3000;
-const PUBLIC_DIR = path.join(__dirname, 'public');
+
+// Auto-detect public folder (handles Render/GitHub folder nesting)
+function findPublicDir() {
+  const candidates = [
+    path.join(__dirname, 'public'),
+    path.join(__dirname, 'GDGC-MSIT', 'public'),
+    path.join(process.cwd(), 'public'),
+    path.join(process.cwd(), 'GDGC-MSIT', 'public'),
+    path.join(process.cwd(), 'src', 'public'),
+  ];
+  for (const dir of candidates) {
+    try { if (fs.existsSync(dir) && fs.statSync(dir).isDirectory()) return dir; } catch (_) {}
+  }
+  return path.join(__dirname, 'public'); // fallback
+}
+const PUBLIC_DIR = findPublicDir();
 
 // ---------- tiny .env loader (no dotenv dependency) ----------
 (function loadEnv() {
