@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Login — GDGC MSIT</title>
+<link rel="icon" href="/images/logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<script>(function(){var t=localStorage.getItem('gdgc-theme');if(t){document.documentElement.setAttribute('data-theme',t);}})();</script>
+</head>
+<body>
+<header class="nav"><div class="container nav-inner">
+  <a class="brand" href="/"><img src="/images/logo.svg" alt="GDGC MSIT Logo" class="brand-badge-img" onerror="this.outerHTML='<span class=&quot;brand-badge&quot;>G</span>'"><span class="brand-name"><strong>GDGC MSIT</strong><span>Google on Campus</span></span></a>
+  <div class="nav-actions"><button class="theme-toggle" type="button" aria-label="Toggle light / dark mode">🌙</button><a class="btn btn-outline btn-sm" href="/">← Home</a></div>
+</div></header>
+
+<main class="auth-wrap">
+  <div class="blob" style="width:320px;height:320px;background:#9b72cb;top:60px;left:-100px"></div>
+  <div class="blob" style="width:280px;height:280px;background:#4285F4;bottom:20px;right:-80px;animation-delay:2s"></div>
+  <div class="auth-card">
+    <div class="auth-logo"><span class="brand-badge" style="background:linear-gradient(135deg,#5f6368,#202124)">🛡️</span></div>
+    <h1>Admin Access</h1>
+    <p class="auth-sub">Restricted area — core team only. View all registered members.</p>
+    <div class="alert" id="alertBox" role="alert"></div>
+    <form id="adminForm" novalidate>
+      <div class="field"><label for="email">Admin email <span class="req">*</span></label>
+        <input class="input" type="email" id="email" placeholder="admin@gdgcmsit.org" required autocomplete="email"></div>
+      <div class="field"><label for="password">Admin password <span class="req">*</span></label>
+        <div class="pw-wrap"><input class="input" type="password" id="password" placeholder="••••••••" required autocomplete="current-password">
+        <button type="button" class="pw-eye" data-eye="password" aria-label="Show password">👁️</button></div></div>
+      <button class="btn btn-grad btn-block" type="submit" id="adminBtn" style="background:linear-gradient(135deg,#5f6368,#202124)">Open Admin Dashboard →</button>
+    </form>
+    <div class="demo-box">
+      <strong>🔑 Default admin (change via .env):</strong><br>
+      Email: <b>admin@gdgcmsit.org</b> · Password: <b>Admin@123</b>
+    </div>
+    <p class="auth-alt">Not an admin? <a href="/login">Member Login</a></p>
+  </div>
+</main>
+<script src="/js/main.js"></script>
+<script>
+  document.querySelectorAll('[data-eye]').forEach(function(b){
+    b.addEventListener('click', function(){ var i=document.getElementById(b.getAttribute('data-eye')); i.type = i.type==='password'?'text':'password'; b.textContent = i.type==='password'?'👁️':'🙈'; });
+  });
+  function showAlert(msg, ok){ var a=document.getElementById('alertBox'); a.textContent=msg; a.className='alert show '+(ok?'alert-success':'alert-error'); }
+  var existing = window.GDGC.getUser();
+  if (existing && existing.role === 'admin') { location.href = '/admin'; }
+
+  document.getElementById('adminForm').addEventListener('submit', async function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    var password = document.getElementById('password').value;
+    var btn = document.getElementById('adminBtn');
+    if (!email || !password) { showAlert('⚠️ Please enter admin email and password.'); return; }
+    btn.disabled = true; btn.textContent = 'Verifying…';
+    try {
+      var data = await window.GDGC.api('/api/auth/login', { method:'POST', body: JSON.stringify({ email: email, password: password }) });
+      if (data.user.role !== 'admin') {
+        showAlert('⛔ This account is a member account, not an admin. Admins only — please use Member Login.');
+        btn.disabled = false; btn.textContent = 'Open Admin Dashboard →';
+        return;
+      }
+      window.GDGC.setSession(data.token, data.user);
+      showAlert('✅ Welcome, Admin! Opening dashboard…', true);
+      setTimeout(function(){ location.href = '/admin'; }, 600);
+    } catch (err) {
+      showAlert('❌ ' + err.message);
+      btn.disabled = false; btn.textContent = 'Open Admin Dashboard →';
+    }
+  });
+</script>
+</body>
+</html>

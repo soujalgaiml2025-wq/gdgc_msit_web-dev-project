@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GDGC MSIT — Google Developer Groups on Campus | Maharaja Surajmal Institute of Technology</title>
+<meta name="description" content="GDGC MSIT is a student-led developer community at Maharaja Surajmal Institute of Technology, powered by Google technologies. Learn, build, and grow together — Web, App, AI/ML, UI/UX, Cloud & more.">
+<link rel="icon" href="/images/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<script>
+  // Apply saved theme before first paint (no flash)
+  (function(){var t=localStorage.getItem('gdgc-theme');if(t){document.documentElement.setAttribute('data-theme',t);}})();
+</script>
+</head>
+<body>
+
+<!-- ============ NAVBAR ============ -->
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="/">
+      <img src="/images/logo.svg" alt="GDGC MSIT Logo" class="brand-badge-img" onerror="this.outerHTML='<span class=&quot;brand-badge&quot;>G</span>'">
+      <span class="brand-name"><strong>GDGC MSIT</strong><span>Google on Campus</span></span>
+    </a>
+    <nav aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#domains">Domains</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="theme-toggle" type="button" aria-label="Toggle light / dark mode">🌙</button>
+      <span id="navAuthSlot" style="display:contents"></span>
+      <button class="hamburger" id="hamburger" type="button" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about">About</a><a href="#domains">Domains</a><a href="#events">Events</a><a href="#achievements">Achievements</a><a href="#team">Team</a><a href="#faq">FAQ</a>
+  <span id="mobileAuthSlot">
+    <a href="/login">Login</a><a href="/register">Join GDGC MSIT</a>
+  </span>
+</div>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="blob" style="width:340px;height:340px;background:#4285F4;top:80px;left:-120px"></div>
+  <div class="blob" style="width:300px;height:300px;background:#EA4335;top:140px;right:-100px;animation-delay:1.5s"></div>
+  <div class="blob" style="width:260px;height:260px;background:#FBBC04;bottom:-80px;left:36%;animation-delay:3s"></div>
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Google Developer Groups · MSIT Campus</span>
+      <h1>
+        <span class="line">Built by students.</span>
+        <span class="line">Powered by <span class="grad-text">Google tech.</span></span>
+      </h1>
+      <p class="lead">GDGC MSIT is where Maharaja Surajmal Institute of Technology students learn to build for the real world — hands-on workshops, hackathons, and projects across Web, App, AI/ML, UI/UX and Cloud, guided by Google technologies and a community that grows together.</p>
+      <div class="hero-cta">
+        <a class="btn btn-grad" href="/register">🚀 Join the Community</a>
+        <a class="btn btn-outline" href="#events">Explore Events →</a>
+      </div>
+      <div class="hero-points">
+        <span><i class="dot" style="background:var(--blue)"></i> 500+ active members</span>
+        <span><i class="dot" style="background:var(--red)"></i> 30+ events every year</span>
+        <span><i class="dot" style="background:var(--green)"></i> Open to all branches</span>
+      </div>
+    </div>
+    <div class="hero-visual reveal visible">
+      <div class="hero-card-main">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <h3>Community Growth</h3><span class="tag g">Live</span>
+        </div>
+        <p style="color:var(--text-soft);font-size:.94rem">Members learning &amp; building with GDGC MSIT this session</p>
+        <div class="mini-row">
+          <div class="mini-chip"><b style="color:var(--blue)"><span data-live-members>500+</span></b><span>Members</span></div>
+          <div class="mini-chip"><b style="color:var(--red)">30+</b><span>Events / Year</span></div>
+          <div class="mini-chip"><b style="color:var(--green)">6</b><span>Domains</span></div>
+        </div>
+        <div style="margin-top:22px;display:grid;gap:14px">
+          <div><div style="display:flex;justify-content:space-between;font-size:.88rem;font-weight:600"><span>Web Development</span><span>92%</span></div><div class="progress"><i data-w="92"></i></div></div>
+          <div><div style="display:flex;justify-content:space-between;font-size:.88rem;font-weight:600"><span>AI / ML</span><span>85%</span></div><div class="progress"><i data-w="85"></i></div></div>
+          <div><div style="display:flex;justify-content:space-between;font-size:.88rem;font-weight:600"><span>UI/UX Design</span><span>78%</span></div><div class="progress"><i data-w="78"></i></div></div>
+        </div>
+      </div>
+      <div class="float-badge fb1"><span class="fb-icon" style="background:var(--blue)">🏆</span><span>Hackathon Winners<small>Smart India Hackathon ’25</small></span></div>
+      <div class="float-badge fb2"><span class="fb-icon" style="background:var(--green)">🎓</span><span>Beginner Friendly<small>No experience needed</small></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STATS ============ -->
+<section class="stats-band" aria-label="Community statistics">
+  <div class="container stats-grid">
+    <div><div class="stat-num" style="color:var(--blue)"><span data-count="500" data-suffix="+">0</span></div><div class="stat-label">Community Members</div></div>
+    <div><div class="stat-num" style="color:var(--red)"><span data-count="30" data-suffix="+">0</span></div><div class="stat-label">Events Every Year</div></div>
+    <div><div class="stat-num" style="color:#d9a400"><span data-count="120" data-suffix="+">0</span></div><div class="stat-label">Projects Built</div></div>
+    <div><div class="stat-num" style="color:var(--green)"><span data-count="15" data-suffix="+">0</span></div><div class="stat-label">Awards &amp; Wins</div></div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee-wrap" aria-hidden="true">
+  <div class="marquee" id="marquee"></div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section class="section" id="about">
+  <div class="container split">
+    <div class="reveal">
+      <span class="eyebrow">About GDGC MSIT</span>
+      <h2>More than a club.<br><span class="grad-text">A launchpad.</span></h2>
+      <p style="color:var(--text-soft);margin-top:18px">Google Developer Groups on Campus (GDGC) at MSIT is a student-led community supported by Google. We help students bridge the gap between classroom theory and industry skills through practical learning, mentorship, and real projects.</p>
+      <ul class="check-list">
+        <li><span class="tick">✓</span><span><strong>Learn by doing</strong> — every session ends with something you built yourself.</span></li>
+        <li><span class="tick">✓</span><span><strong>Mentor-led tracks</strong> — seniors and alumni guide you domain by domain.</span></li>
+        <li><span class="tick">✓</span><span><strong>Google technologies</strong> — Firebase, Flutter, TensorFlow, Google Cloud &amp; more.</span></li>
+        <li><span class="tick">✓</span><span><strong>A network for life</strong> — teammates, collaborators, and future referrals.</span></li>
+      </ul>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:30px">
+        <a class="btn btn-primary" href="/register">Become a Member</a>
+        <a class="btn btn-ghost" href="#team">Meet the Team</a>
+      </div>
+    </div>
+    <div class="reveal reveal-d1">
+      <div class="about-visual">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80" alt="GDGC MSIT members collaborating on a project" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+        <div class="about-visual-inner">
+          <h3>Ideas become products here.</h3>
+          <p style="opacity:.92;font-size:.95rem">Workshops · Hackathons · Buildathons · Study Jams</p>
+        </div>
+      </div>
+      <div class="code-window" style="margin-top:-46px;position:relative;margin-left:24px;margin-right:24px">
+        <span class="c">// every expert was once a beginner who joined</span><br>
+        <span class="k">const</span> future = <span class="k">await</span> gdgc.<span class="f">join</span>(<span class="s">"MSIT"</span>);<br>
+        future.<span class="f">build</span>([<span class="s">"skills"</span>, <span class="s">"projects"</span>, <span class="s">"confidence"</span>]);
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DOMAINS ============ -->
+<section class="section section-soft" id="domains">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Our Domains</span>
+      <h2>Pick a track. <span class="grad-text">Master a craft.</span></h2>
+      <p>Six focused domains, one community. Choose yours during registration — or explore all of them.</p>
+    </div>
+    <div class="grid-3">
+      <article class="card reveal">
+        <div class="card-icon" style="background:var(--blue)">🌐</div>
+        <h3>Web Development</h3>
+        <p>HTML, CSS, JavaScript, React and Next.js — from your first webpage to deployed, full-stack applications.</p>
+        <div style="margin-top:14px"><span class="tag">React</span><span class="tag">Next.js</span><span class="tag">Node.js</span><span class="tag">Tailwind</span></div>
+      </article>
+      <article class="card reveal reveal-d1">
+        <div class="card-icon" style="background:var(--green)">📱</div>
+        <h3>App Development</h3>
+        <p>Build cross-platform apps with Flutter and Firebase — beautiful apps that ship to Android and beyond.</p>
+        <div style="margin-top:14px"><span class="tag g">Flutter</span><span class="tag g">Firebase</span><span class="tag g">Dart</span></div>
+      </article>
+      <article class="card reveal reveal-d2">
+        <div class="card-icon" style="background:linear-gradient(135deg,#9b72cb,#d96570)">🤖</div>
+        <h3>AI / ML</h3>
+        <p>Python, machine learning and TensorFlow — train models, explore data, and build intelligent systems.</p>
+        <div style="margin-top:14px"><span class="tag r">Python</span><span class="tag r">TensorFlow</span><span class="tag r">GenAI</span></div>
+      </article>
+      <article class="card reveal">
+        <div class="card-icon" style="background:#e8833a">🎨</div>
+        <h3>UI/UX Design</h3>
+        <p>Research, wireframes and interfaces people love — design thinking with Figma and real user feedback.</p>
+        <div style="margin-top:14px"><span class="tag y">Figma</span><span class="tag y">Design Systems</span><span class="tag y">Prototyping</span></div>
+      </article>
+      <article class="card reveal reveal-d1">
+        <div class="card-icon" style="background:#12a5b4">☁️</div>
+        <h3>Cloud &amp; DevOps</h3>
+        <p>Google Cloud, deployment and automation — take your projects from localhost to the world.</p>
+        <div style="margin-top:14px"><span class="tag">Google Cloud</span><span class="tag">Docker</span><span class="tag">CI/CD</span></div>
+      </article>
+      <article class="card reveal reveal-d2">
+        <div class="card-icon" style="background:#5f6368">🛡️</div>
+        <h3>Cybersecurity</h3>
+        <p>Ethical hacking, web security and safe coding practices — learn to protect what you build.</p>
+        <div style="margin-top:14px"><span class="tag r">Ethical Hacking</span><span class="tag">Web Security</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EVENTS ============ -->
+<section class="section" id="events">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Events &amp; Activities</span>
+      <h2>Something is always <span class="grad-text">happening.</span></h2>
+      <p>Workshops, hackathons and study jams — most events are free and open to all MSIT students.</p>
+    </div>
+    <div class="grid-3">
+      <article class="card event-card reveal">
+        <div class="event-top">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80" alt="Web development workshop" style="border-radius:14px;height:170px;width:100%;object-fit:cover;margin-bottom:18px">
+          <span class="event-date"><b>14</b><span>Mar</span></span>
+          <h3 style="margin-top:14px">React Sprint: Zero to Deployed</h3>
+          <div class="event-meta"><span>📍 Seminar Hall, MSIT</span><span>🕑 2:00 PM onwards</span></div>
+          <p style="color:var(--text-soft);margin-top:10px">A hands-on weekend sprint — components, hooks and deployment, ending with your own live app.</p>
+        </div>
+        <div class="event-foot"><span class="badge-open">● Registrations Open</span><a class="btn btn-primary btn-sm" href="/register">Join Event</a></div>
+      </article>
+      <article class="card event-card reveal reveal-d1">
+        <div class="event-top">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80" alt="Hackathon at GDGC MSIT" style="border-radius:14px;height:170px;width:100%;object-fit:cover;margin-bottom:18px">
+          <span class="event-date" style="background:linear-gradient(135deg,#EA4335,#FBBC04)"><b>28</b><span>Mar</span></span>
+          <h3 style="margin-top:14px">HackMSIT ’26 — 24-Hour Hackathon</h3>
+          <div class="event-meta"><span>📍 Main Auditorium</span><span>🕙 10:00 AM · 24 hrs</span></div>
+          <p style="color:var(--text-soft);margin-top:10px">Form a team, pick a problem, build all night. Mentors, food, prizes — and glory for the winners.</p>
+        </div>
+        <div class="event-foot"><span class="badge-open">● Registrations Open</span><a class="btn btn-primary btn-sm" href="/register">Form a Team</a></div>
+      </article>
+      <article class="card event-card reveal reveal-d2">
+        <div class="event-top">
+          <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=900&q=80" alt="AI/ML study jam session" style="border-radius:14px;height:170px;width:100%;object-fit:cover;margin-bottom:18px">
+          <span class="event-date" style="background:linear-gradient(135deg,#34A853,#4285F4)"><b>05</b><span>Apr</span></span>
+          <h3 style="margin-top:14px">GenAI Study Jam</h3>
+          <div class="event-meta"><span>📍 Lab 4, CSE Block</span><span>🕑 2:00 PM onwards</span></div>
+          <p style="color:var(--text-soft);margin-top:10px">Explore generative AI with Google AI Studio — prompts, APIs and your first AI-powered mini project.</p>
+        </div>
+        <div class="event-foot"><span class="badge-soon">● Coming Soon</span><a class="btn btn-outline btn-sm" href="/register">Get Notified</a></div>
+      </article>
+    </div>
+
+    <div class="grid-2" style="margin-top:24px">
+      <article class="card reveal" style="display:flex;gap:20px;align-items:center">
+        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=700&q=80" alt="DevFest conference" style="width:150px;height:130px;object-fit:cover;border-radius:16px;flex:none">
+        <div><h3>DevFest Delhi — Student Edition</h3><p style="color:var(--text-soft);margin-top:8px;font-size:.95rem">Our delegation joins speakers and communities from across the region for talks, demos and networking.</p></div>
+      </article>
+      <article class="card reveal reveal-d1" style="display:flex;gap:20px;align-items:center">
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=700&q=80" alt="UIUX design workshop" style="width:150px;height:130px;object-fit:cover;border-radius:16px;flex:none">
+        <div><h3>Design-a-Thon: Figma Fridays</h3><p style="color:var(--text-soft);margin-top:8px;font-size:.95rem">Weekly design challenges — get feedback from senior designers and grow a portfolio that gets noticed.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACHIEVEMENTS ============ -->
+<section class="section section-soft" id="achievements">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Achievements</span>
+      <h2>Milestones we’re <span class="grad-text">proud of.</span></h2>
+      <p>From campus hackathons to national stages — the community keeps showing up and winning.</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item reveal"><span class="tl-dot">🏆</span><div class="tl-card"><span class="tl-year">2025</span><h3 style="margin:6px 0">Winners — Smart India Hackathon</h3><p style="color:var(--text-soft)">Team MSIT Bytes won the national finale with an AI-powered accessibility platform used by partner NGOs.</p></div></div>
+      <div class="tl-item reveal"><span class="tl-dot">⭐</span><div class="tl-card"><span class="tl-year">2025</span><h3 style="margin:6px 0">Google Cloud Study Jams — Top Campus</h3><p style="color:var(--text-soft)">Highest completion rate in the region with 180+ students earning Google Cloud skill badges.</p></div></div>
+      <div class="tl-item reveal"><span class="tl-dot">🚀</span><div class="tl-card"><span class="tl-year">2024</span><h3 style="margin:6px 0">500+ Members Milestone</h3><p style="color:var(--text-soft)">Crossed 500 active members across all six domains — our largest cohort ever.</p></div></div>
+      <div class="tl-item reveal"><span class="tl-dot">💡</span><div class="tl-card"><span class="tl-year">2024</span><h3 style="margin:6px 0">Best Community — Inter-College Meet</h3><p style="color:var(--text-soft)">Recognised for event quality, mentorship and inclusivity at the Delhi GDG inter-campus meet.</p></div></div>
+      <div class="tl-item reveal"><span class="tl-dot">🎓</span><div class="tl-card"><span class="tl-year">2023</span><h3 style="margin:6px 0">GDGC MSIT Chapter Founded</h3><p style="color:var(--text-soft)">Started with 40 curious students and one belief: everyone can build something great.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TEAM ============ -->
+<section class="section" id="team">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Team Highlights</span>
+      <h2>The people behind <span class="grad-text">the magic.</span></h2>
+      <p>A student-led core team of organisers, mentors and domain leads — supported by faculty advisors.</p>
+    </div>
+    <div class="grid-3" id="teamGrid"></div>
+    <p class="reveal" style="text-align:center;color:var(--text-soft);margin-top:34px">Want to see your name here? <a href="/register" style="color:var(--blue);font-weight:700">Join GDGC MSIT →</a></p>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="section section-soft" id="testimonials">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Member Stories</span>
+      <h2>Loved by <span class="grad-text">learners.</span></h2>
+      <p>Real words from MSIT students whose journey started with a single workshop.</p>
+    </div>
+    <div class="grid-3">
+      <article class="card testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>“I joined knowing zero coding. Two semesters later I had deployed three React apps and placed an internship. GDGC changed my college life.”</p>
+        <div class="testi-person"><span class="avatar" style="background:var(--blue)">A</span><div><strong>Ananya Verma</strong><br><small style="color:var(--muted)">CSE ’27 · Web Dev Lead</small></div></div>
+      </article>
+      <article class="card testi-card reveal reveal-d1">
+        <div class="stars">★★★★★</div>
+        <p>“The AI/ML track took me from notebooks to a real model at HackMSIT. The mentors review your work personally — you never feel lost.”</p>
+        <div class="testi-person"><span class="avatar" style="background:var(--red)">K</span><div><strong>Kartik Rao</strong><br><small style="color:var(--muted)">AI ’26 · HackMSIT Finalist</small></div></div>
+      </article>
+      <article class="card testi-card reveal reveal-d2">
+        <div class="stars">★★★★★</div>
+        <p>“As a first-year I was nervous, but Figma Fridays welcomed me in. Now I design for the whole community’s events.”</p>
+        <div class="testi-person"><span class="avatar" style="background:var(--green)">S</span><div><strong>Sara Khan</strong><br><small style="color:var(--muted)">ECE ’28 · UI/UX Member</small></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section" id="faq">
+  <div class="container" style="max-width:820px">
+    <div class="section-head reveal">
+      <span class="eyebrow">FAQ</span>
+      <h2>Questions? <span class="grad-text">Answered.</span></h2>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item"><button class="faq-q" type="button">Who can join GDGC MSIT?<span class="chev">⌄</span></button><div class="faq-a"><div>Any MSIT student from any branch or year can join — no prior coding experience required. Beginners are equally welcome.</div></div></div>
+      <div class="faq-item"><button class="faq-q" type="button">Is there any fee to join?<span class="chev">⌄</span></button><div class="faq-a"><div>Membership is completely free. Most workshops and study jams are free too, thanks to our sponsors and Google community support.</div></div></div>
+      <div class="faq-item"><button class="faq-q" type="button">How much time do I need each week?<span class="chev">⌄</span></button><div class="faq-a"><div>Typically 2–3 hours a week for sessions and practice. Everything is designed to fit around your class schedule and exams.</div></div></div>
+      <div class="faq-item"><button class="faq-q" type="button">Can I switch domains later?<span class="chev">⌄</span></button><div class="faq-a"><div>Absolutely. You pick a primary domain at registration, but you’re free to attend sessions of any other track and switch anytime via your member dashboard.</div></div></div>
+      <div class="faq-item"><button class="faq-q" type="button">Do you offer certificates?<span class="chev">⌄</span></button><div class="faq-a"><div>Yes — participation certificates for events, plus Google Cloud / study-jam skill badges you can add to your LinkedIn.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="cta-band reveal">
+      <h2>Your journey starts<br>with one click.</h2>
+      <p>Create your free member account, pick your domain, and get workshop invites before anyone else.</p>
+      <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+        <a class="btn btn-white" href="/register">Create Free Account →</a>
+        <a class="btn btn-glass" href="/login">I already have an account</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/" style="margin-bottom:16px"><img src="/images/logo.svg" alt="GDGC MSIT Logo" class="brand-badge-img" onerror="this.outerHTML='<span class=&quot;brand-badge&quot;>G</span>'"><span class="brand-name"><strong>GDGC MSIT</strong><span>Google on Campus</span></span></a>
+        <p style="color:var(--text-soft);font-size:.95rem;margin-top:14px">A student developer community at Maharaja Surajmal Institute of Technology, learning and building with Google technologies.</p>
+        <div class="socials" style="justify-content:flex-start;margin-top:18px">
+          <a href="https://www.linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+          <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub">⌘</a>
+          <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram">◎</a>
+          <a href="https://www.youtube.com" target="_blank" rel="noopener" aria-label="YouTube">▶</a>
+          <a href="https://x.com" target="_blank" rel="noopener" aria-label="X (Twitter)">𝕏</a>
+        </div>
+      </div>
+      <div><h4>Explore</h4><ul class="footer-links"><li><a href="#about">About Us</a></li><li><a href="#domains">Domains</a></li><li><a href="#events">Events</a></li><li><a href="#achievements">Achievements</a></li><li><a href="#team">Our Team</a></li></ul></div>
+      <div><h4>Get Involved</h4><ul class="footer-links"><li><a href="/register">Join as Member</a></li><li><a href="/login">Member Login</a></li><li><a href="/member-dashboard">My Dashboard</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+      <div><h4>Community</h4><ul class="footer-links"><li><a href="/admin-login">Admin Login</a></li><li><a href="https://developers.google.com/community/gdg" target="_blank" rel="noopener">Google for Developers</a></li><li><a href="https://gdg.community.dev" target="_blank" rel="noopener">GDG Community</a></li><li><a href="mailto:gdgc@msit.ac.in">gdgc@msit.ac.in</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 GDGC MSIT · Maharaja Surajmal Institute of Technology</span>
+      <span>Made with ❤️ by students, for students.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/js/main.js"></script>
+<script>
+  // Tech marquee (duplicated for seamless loop)
+  (function(){
+    var items = ['⚛️ React','🟨 JavaScript','🔥 Firebase','🤖 TensorFlow','📱 Flutter','☁️ Google Cloud','🎨 Figma','🐳 Docker','🐍 Python','▲ Next.js','◆ Angular','🌐 HTML/CSS'];
+    var html = items.concat(items).map(function(t){ return '<span class="mq-pill">' + t + '</span>'; }).join('');
+    document.getElementById('marquee').innerHTML = html;
+  })();
+
+  // Team highlights
+  (function(){
+    var team = [
+      { n:'Arjun Malhotra', r:'Community Lead', c:'#4285F4', i:'AM', d:'Organises every event calendar and keeps 500+ members inspired. Final-year CSE.' },
+      { n:'Diya Sharma', r:'Web Dev Lead', c:'#EA4335', i:'DS', d:'Runs React Sprints and mentors 60+ juniors into confident frontend developers.' },
+      { n:'Nikhil Verma', r:'AI/ML Lead', c:'#34A853', i:'NV', d:'Leads the GenAI study jam and ML project reviews every fortnight.' },
+      { n:'Ishita Kapoor', r:'UI/UX Lead', c:'#e8833a', i:'IK', d:'Designs our brand, runs Figma Fridays and judges every design-a-thon.' },
+      { n:'Rahul Yadav', r:'App Dev Lead', c:'#9b72cb', i:'RY', d:'Flutter enthusiast — has shipped 4 student apps with Firebase backends.' },
+      { n:'Meera Joshi', r:'Events & Ops', c:'#12a5b4', i:'MJ', d:'The backbone of HackMSIT logistics, sponsors and 1,200+ attendees.' }
+    ];
+    document.getElementById('teamGrid').innerHTML = team.map(function(m, idx){
+      return '<article class="card team-card reveal reveal-d' + (idx % 3) + '">' +
+        '<span class="avatar" style="background:' + m.c + '">' + m.i + '</span>' +
+        '<h3>' + m.n + '</h3><div class="team-role">' + m.r + '</div>' +
+        '<p>' + m.d + '</p>' +
+        '<div class="socials"><a href="https://www.linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">in</a><a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub">⌘</a></div></article>';
+    }).join('');
+    // re-observe dynamically injected cards
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function(es){ es.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('visible'); io.unobserve(en.target);} }); }, { threshold: 0.12 });
+      document.querySelectorAll('#teamGrid .reveal').forEach(function(el){ io.observe(el); });
+    } else { document.querySelectorAll('#teamGrid .reveal').forEach(function(el){ el.classList.add('visible'); }); }
+  })();
+</script>
+</body>
+</html>

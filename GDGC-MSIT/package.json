@@ -1,0 +1,25 @@
+{
+  "name": "gdgc-msit",
+  "version": "1.0.0",
+  "description": "Google Developer Groups on Campus — MSIT | Official Landing Page with Member Registration, Login, Database & Admin Dashboard (zero dependencies, Node built-ins only)",
+  "main": "server.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js"
+  },
+  "keywords": [
+    "gdgc",
+    "msit",
+    "google developer groups",
+    "landing page",
+    "sqlite",
+    "authentication"
+  ],
+  "author": "GDGC MSIT",
+  "license": "MIT",
+  "dependencies": {}
+}
